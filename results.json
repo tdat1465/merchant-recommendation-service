@@ -1,0 +1,41 @@
+{
+  "events": 38113,
+  "users": 1075,
+  "venues": 8873,
+  "training_groups": 1157,
+  "validation_ndcg10": {
+    "20": 0.204622,
+    "50": 0.205632
+  },
+  "selected_trees": 50,
+  "test": {
+    "all": {
+      "users": 617,
+      "recall100": 0.372771,
+      "popular": 0.004534,
+      "item_cf": 0.157332,
+      "ranker": 0.20604
+    },
+    "cold": {
+      "users": 3,
+      "recall100": 0.0,
+      "popular": 0.0,
+      "item_cf": 0.0,
+      "ranker": 0.0
+    },
+    "1_to_5": {
+      "users": 13,
+      "recall100": 0.153846,
+      "popular": 0.0,
+      "item_cf": 0.125456,
+      "ranker": 0.115385
+    },
+    "6_plus": {
+      "users": 601,
+      "recall100": 0.379368,
+      "popular": 0.004655,
+      "item_cf": 0.158807,
+      "ranker": 0.20903
+    }
+  }
+}

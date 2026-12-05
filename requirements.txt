@@ -1,0 +1,7 @@
+numpy==2.3.4
+pandas==2.3.3
+scipy==1.16.3
+lightgbm==4.7.0
+fastapi==0.165.2
+uvicorn==0.55.0
+requests==2.32.5
