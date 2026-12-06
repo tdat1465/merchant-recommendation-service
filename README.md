@@ -46,3 +46,5 @@ One local run on an Intel family 6 model 154 CPU with one Uvicorn worker, concur
 ## Data credit
 
 Dingqi Yang, Daqing Zhang, Vincent W. Zheng and Zhiyong Yu, *Modeling User Activity Preference by Leveraging User Spatial Temporal Characteristics in LBSNs*, IEEE Transactions on Systems, Man, and Cybernetics: Systems, 2015. [Authors' dataset page](https://sites.google.com/site/yangdingqi/home/foursquare-dataset) · [NYC CSV mirror](https://github.com/turnoworks/MLA_METROPOLIS). Raw records and user histories are excluded from this repository.
+
+See [Spark batch pipeline](SPARK.md) for the PySpark SQL and MLlib ALS experiment and versioned batch serving.
