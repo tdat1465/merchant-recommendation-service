@@ -1,0 +1,12 @@
+{
+  "global_window": {
+    "seconds": 4.035962128000001,
+    "venues": 38333,
+    "plan": "AdaptiveSparkPlan isFinalPlan=false\n+- Window [row_number() windowspecdefinition(venueId#18 ASC NULLS FIRST, specifiedwindowframe(RowFrame, unboundedpreceding$(), currentrow$())) AS item#73], [venueId#18 ASC NULLS FIRST]\n   +- Sort [venueId#18 ASC NULLS FIRST], false, 0\n      +- InMemoryTableScan [venueId#18]\n            +- InMemoryRelation [venueId#18], StorageLevel(disk, memory, deserialized, 1 replicas)\n                  +- AdaptiveSparkPlan isFinalPlan=false\n                     +- HashAggregate(keys=[venueId#18], functions=[], output=[venueId#18])\n                        +- Exchange hashpartitioning(venueId#18, 200), ENSURE_REQUIREMENTS, [plan_id=274]\n                           +- HashAggregate(keys=[venueId#18], functions=[], output=[venueId#18])\n                              +- FileScan csv [venueId#18] Batched: false, DataFilters: [], Format: CSV, Location: InMemoryFileIndex(1 paths)[file:/mnt/e/Codex/Documents/ChatGPT/CV/merchant-recommendation-service..., PartitionFilters: [], PushedFilters: [], ReadSchema: struct<venueId:string>\n"
+  },
+  "partitioned_index": {
+    "seconds": 6.353050152000009,
+    "venues": 38333,
+    "plan": "*(1) Scan ExistingRDD[venueId#157,item#158L]\n"
+  }
+}

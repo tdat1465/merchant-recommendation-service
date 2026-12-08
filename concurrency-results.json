@@ -1,0 +1,30 @@
+{
+  "1": {
+    "requests": 500,
+    "p50_ms": 15.358949996880256,
+    "p95_ms": 29.02390999952331,
+    "requests_per_second": 63.590432844803146,
+    "versions": [
+      "benchmark-copy"
+    ]
+  },
+  "10": {
+    "requests": 500,
+    "p50_ms": 14.368749998538988,
+    "p95_ms": 30.75385499687399,
+    "requests_per_second": 591.4714081547678,
+    "versions": [
+      "benchmark-copy"
+    ]
+  },
+  "50": {
+    "requests": 500,
+    "p50_ms": 67.75774999914574,
+    "p95_ms": 111.74487499411042,
+    "requests_per_second": 626.903199747557,
+    "versions": [
+      "2abb961a7595404c81aad584cd7df2d9",
+      "benchmark-copy"
+    ]
+  }
+}

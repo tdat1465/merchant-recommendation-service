@@ -1,7 +1,7 @@
 """Compare fixed-budget retrieval methods and publish the validation winner."""
 from contextlib import closing
 import json
-import os
+from atomic_publish import replace_pointer
 import sqlite3
 import time
 import uuid
@@ -84,7 +84,7 @@ def publish(batch, method, model, date, fail=False):
                     top10_coverage=full_lists / len(batch.snapshot.history), published_at=time.time())
     tmp = OUT / (version + ".json")
     tmp.write_text(json.dumps(metadata))
-    os.replace(tmp, OUT / "current.json")
+    replace_pointer(tmp, OUT / "current.json")
 
 
 def main():

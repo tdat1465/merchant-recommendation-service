@@ -1,0 +1,14 @@
+{
+  "new_to_user": {
+    "users": 315,
+    "hits100": 22
+  },
+  "repeat": {
+    "users": 209,
+    "hits100": 208
+  },
+  "unseen_venue": {
+    "users": 93,
+    "hits100": 0
+  }
+}
